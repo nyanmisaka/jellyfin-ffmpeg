@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/FFmpeg/nv-codec-headers.git"
-SCRIPT_COMMIT="956b49b0d3a19465e8eb997b7e39c548ad9dd4b2"
+SCRIPT_COMMIT="0a6fba9a2820628b8103464f4c8753ee05838baa"
 
 ffbuild_enabled() {
     [[ $TARGET == mac* ]] && return -1
